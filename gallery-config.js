@@ -57,6 +57,14 @@ var GALLERY_PHOTOS = [
   { src: '/public/images/shower-doors/showerdoor-47.jpg', cat: 'shower', alt: 'Frameless shower glass NJ' },
   { src: '/public/images/shower-doors/showerdoor-48.jpg', cat: 'shower', alt: 'Custom shower door NJ' },
   { src: '/public/images/shower-doors/showerdoor-49.jpg', cat: 'shower', alt: 'Frameless shower door installation' },
+  { src: '/public/images/shower-doors/showerdoor-50.jpg', cat: 'shower', alt: 'Frameless shower door installation' },
+  { src: '/public/images/shower-doors/showerdoor-51.jpg', cat: 'shower', alt: 'Frameless shower door installation' },
+  { src: '/public/images/shower-doors/showerdoor-52.jpg', cat: 'shower', alt: 'Frameless shower door installation' },
+  { src: '/public/images/shower-doors/showerdoor-53.jpg', cat: 'shower', alt: 'Frameless shower door installation' },
+  { src: '/public/images/shower-doors/showerdoor-54.jpg', cat: 'shower', alt: 'Frameless shower door installation' },
+  { src: '/public/images/shower-doors/showerdoor-55.jpg', cat: 'shower', alt: 'Frameless shower door installation' },
+  { src: '/public/images/shower-doors/showerdoor-56.jpg', cat: 'shower', alt: 'Frameless shower door installation' },
+  { src: '/public/images/shower-doors/showerdoor-57.jpg', cat: 'shower', alt: 'Frameless shower door installation' },
 
   // -- MIRRORS --
   { src: '/public/images/mirrors/mirror-1.jpg', cat: 'mirror', alt: 'Custom mirror installation' },
@@ -82,6 +90,10 @@ var GALLERY_PHOTOS = [
   { src: '/public/images/mirrors/mirror-21.jpg', cat: 'mirror', alt: 'Custom mirror installation' },
   { src: '/public/images/mirrors/mirror-22.jpg', cat: 'mirror', alt: 'Custom mirror installation' },
   { src: '/public/images/mirrors/mirror-23.jpg', cat: 'mirror', alt: 'Custom mirror installation' },
+  { src: '/public/images/mirrors/mirror-24.jpg', cat: 'mirror', alt: 'Custom mirror installation' },
+  { src: '/public/images/mirrors/mirror-25.jpg', cat: 'mirror', alt: 'Custom mirror installation' },
+  { src: '/public/images/mirrors/mirror-26.jpg', cat: 'mirror', alt: 'Custom mirror installation' },
+  { src: '/public/images/mirrors/mirror-27.jpg', cat: 'mirror', alt: 'Custom mirror installation' },
 
   // -- GLASS RAILINGS --
   { src: '/public/images/railings/railing-1.jpg', cat: 'railing', alt: 'Glass railing installation' },
@@ -110,6 +122,7 @@ var GALLERY_PHOTOS = [
   { src: '/public/images/railings/railing-24.jpg', cat: 'railing', alt: 'Custom glass railing' },
   { src: '/public/images/railings/railing-25.jpg', cat: 'railing', alt: 'Custom glass railing' },
   { src: '/public/images/railings/railing-26.jpg', cat: 'railing', alt: 'Custom glass railing' },
+  { src: '/public/images/railings/railing-27.jpg', cat: 'railing', alt: 'Custom glass railing' },
 
   // -- OFFICE PARTITIONS --
   { src: '/public/images/office/office-1.jpg', cat: 'office', alt: 'Office glass partition' },
