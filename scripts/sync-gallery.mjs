@@ -127,6 +127,14 @@ async function processImage(buf, destPath, thumbPath) {
   fs.writeFileSync(thumbPath, thumb);
 }
 
+// Thumbnail path for a photo. `local` is stored without a leading slash
+// ("public/images/..."), so match with or without one. (Before 12/2026 this
+// used replace('/public/images/', ...), which never matched: the thumbnail
+// overwrote the full photo and no thumbnail file was created.)
+function thumbPathFor(local) {
+  return local.replace(/^(\/?)public\/images\//, '$1public/images/thumbs/');
+}
+
 function loadManifest() {
   try { return JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8')); }
   catch { return { items: {} }; }
@@ -189,7 +197,7 @@ async function main() {
           log(`  - remove ${it.local} (gone from SharePoint)`);
           if (!dryRun) {
             fs.rmSync(it.local, { force: true });
-            fs.rmSync(it.local.replace('/public/images/', '/public/images/thumbs/'), { force: true });
+            fs.rmSync(thumbPathFor(it.local), { force: true });
             delete byRemoteId[rid];
             changed = true;
           }
@@ -205,13 +213,17 @@ async function main() {
     for (const item of remote) {
       if (EXCLUDE_NAMES.has(item.name)) { log(`  x skip ${item.name} (owner-removed)`); continue; }
       const existing = byRemoteId[item.id];
-      if (existing && existing.eTag === item.eTag) continue;
+      // Repair: a photo whose thumbnail is missing was hit by the old path bug
+      // (saved at thumbnail size, no thumbnail), so rebuild it from the original.
+      // `rebuild: true` in the manifest forces the same rebuild.
+      const needsRepair = existing && (existing.rebuild === true || !fs.existsSync(thumbPathFor(existing.local)));
+      if (existing && existing.eTag === item.eTag && !needsRepair) continue;
       const num = existing ? existing.num : nextNum++;
       const local = `public/images/${c.dest}/${c.prefix}-${num}.jpg`;
-      log(`  + ${item.name} -> ${c.prefix}-${num}.jpg${existing ? ' (updated)' : ''}`);
+      log(`  + ${item.name} -> ${c.prefix}-${num}.jpg${needsRepair ? ' (repair: rebuild full size + thumbnail)' : existing ? ' (updated)' : ''}`);
       if (!dryRun) {
         const buf = await downloadBuf(token, drive.id, item);
-        await processImage(buf, local, local.replace('/public/images/', '/public/images/thumbs/'));
+        await processImage(buf, local, thumbPathFor(local));
         byRemoteId[item.id] = {
           local, num, cat: c.cat, dest: c.dest, prefix: c.prefix,
           name: item.name, eTag: item.eTag, alt: ALT_BY_CAT[c.cat],

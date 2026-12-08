@@ -14,11 +14,11 @@ const PAGES = {
   home: {
     dir: '',
     title: 'Defined Glass Creations | Custom Glass & Mirror | NJ, PA, NY',
-    desc: 'Defined Glass Creations is a full-service glass company in Howell, NJ. Frameless shower doors, custom mirrors, glass railings, office partitions, and commercial storefronts across NJ, PA & NY. Licensed & insured since 2017. Free estimates: (732) 708-2580.',
+    desc: 'Custom glass in Howell, NJ: frameless showers, mirrors, railings and storefronts across NJ, PA and NY. Free estimates: (732) 708-2580.',
   },
   services: {
     dir: 'services',
-    title: 'Glass Services | Shower Doors, Mirrors, Railings, Storefronts | Defined Glass',
+    title: 'Glass Services: Showers, Mirrors, Railings | Defined Glass',
     desc: 'Residential and commercial glass services: frameless shower enclosures, custom mirrors, glass railings, office partitions, storefronts and curtain wall systems. Serving NJ, PA & NY.',
   },
   gallery: {

@@ -1188,7 +1188,8 @@
       "prefix": "showerdoor",
       "name": "WA_20261110_chrome-bypass-tub-slider.jpeg",
       "eTag": "\"{F236B6F8-2B87-4608-B2B4-254543E84182},2\"",
-      "alt": "Frameless shower door installation"
+      "alt": "Frameless shower door installation",
+      "rebuild": true
     },
     "01ZVD33C4XFHOPQVVZPBDKFBEK53UHZSQO": {
       "local": "public/images/shower-doors/showerdoor-51.jpg",
@@ -1198,7 +1199,8 @@
       "prefix": "showerdoor",
       "name": "WA_20261116_frameless-tub-slider.jpeg",
       "eTag": "\"{F8DC2997-B956-4678-A284-8AEEE87CCA0E},2\"",
-      "alt": "Frameless shower door installation"
+      "alt": "Frameless shower door installation",
+      "rebuild": true
     },
     "01ZVD33CYUEUUY2YAJQBAZBDGR3OKR3VW7": {
       "local": "public/images/shower-doors/showerdoor-52.jpg",
@@ -1208,7 +1210,8 @@
       "prefix": "showerdoor",
       "name": "WA_20261119_frameless-bronze-hardware.jpeg",
       "eTag": "\"{8D292514-0960-4180-908C-D1DB951DD6DF},2\"",
-      "alt": "Frameless shower door installation"
+      "alt": "Frameless shower door installation",
+      "rebuild": true
     },
     "01ZVD33CYCKC4MAUMWX5GLLOQGQH3NFVTY": {
       "local": "public/images/shower-doors/showerdoor-53.jpg",
@@ -1218,7 +1221,8 @@
       "prefix": "showerdoor",
       "name": "WA_20261119_frameless-enclosure-bench.jpeg",
       "eTag": "\"{C0B85002-9651-4CBF-B5BA-0681F6D2D678},2\"",
-      "alt": "Frameless shower door installation"
+      "alt": "Frameless shower door installation",
+      "rebuild": true
     },
     "01ZVD33C7IXUUJEOQ5TNDKALMSGOTLBLYE": {
       "local": "public/images/shower-doors/showerdoor-54.jpg",
@@ -1228,7 +1232,8 @@
       "prefix": "showerdoor",
       "name": "WA_20261120_steam-shower-gold.jpeg",
       "eTag": "\"{9228BDE8-1D3A-469B-A02D-9233A6B0AF04},2\"",
-      "alt": "Frameless shower door installation"
+      "alt": "Frameless shower door installation",
+      "rebuild": true
     },
     "01ZVD33C5S3QV7FURW5VAZ3NGYCIICQXI2": {
       "local": "public/images/shower-doors/showerdoor-55.jpg",
@@ -1238,7 +1243,8 @@
       "prefix": "showerdoor",
       "name": "WA_20261124_corner-shower-gold.jpeg",
       "eTag": "\"{F22BDCB2-36D2-41ED-9DB4-D81210285D1A},2\"",
-      "alt": "Frameless shower door installation"
+      "alt": "Frameless shower door installation",
+      "rebuild": true
     },
     "01ZVD33C4OUR5ZDXEZBJE2RW6SQCHTDXDF": {
       "local": "public/images/shower-doors/showerdoor-56.jpg",
@@ -1248,7 +1254,8 @@
       "prefix": "showerdoor",
       "name": "WA_20261126_gold-framed-transom.jpeg",
       "eTag": "\"{917BA48E-99DC-490A-A8DB-D2808F31DC65},2\"",
-      "alt": "Frameless shower door installation"
+      "alt": "Frameless shower door installation",
+      "rebuild": true
     },
     "01ZVD33CZOPZWGSUN7PNBKH5ULWP6N3REA": {
       "local": "public/images/shower-doors/showerdoor-57.jpg",
@@ -1258,7 +1265,8 @@
       "prefix": "showerdoor",
       "name": "WA_20261126_matte-black-framed.jpeg",
       "eTag": "\"{696C7E2E-BF51-427B-A3F6-8BB3FCDDC480},2\"",
-      "alt": "Frameless shower door installation"
+      "alt": "Frameless shower door installation",
+      "rebuild": true
     },
     "01ZVD33C3TPV2SYGCCD5H3X3QIPBRW6AC5": {
       "local": "public/images/railings/railing-27.jpg",
@@ -1268,7 +1276,8 @@
       "prefix": "railing",
       "name": "WA_20261112_mezzanine-railing-black-cap.jpeg",
       "eTag": "\"{2C757D73-4218-4F1F-BBEE-0878636F005D},2\"",
-      "alt": "Custom glass railing"
+      "alt": "Custom glass railing",
+      "rebuild": true
     },
     "01ZVD33C2ICPO2JXSL75EKVAFHA75LMKTB": {
       "local": "public/images/mirrors/mirror-24.jpg",
@@ -1278,7 +1287,8 @@
       "prefix": "mirror",
       "name": "WA_20261113_mirror-back-hutch.jpeg",
       "eTag": "\"{A4DD1348-4BDE-48FF-AA80-A707FAB62A61},2\"",
-      "alt": "Custom mirror installation"
+      "alt": "Custom mirror installation",
+      "rebuild": true
     },
     "01ZVD33C6PIHE5YJ765FB3EYAOEMIHLNR3": {
       "local": "public/images/mirrors/mirror-25.jpg",
@@ -1288,7 +1298,8 @@
       "prefix": "mirror",
       "name": "WA_20261116_closet-door-mirror.jpeg",
       "eTag": "\"{DCC941CF-FE27-43E9-B260-0E231075B63B},2\"",
-      "alt": "Custom mirror installation"
+      "alt": "Custom mirror installation",
+      "rebuild": true
     },
     "01ZVD33CZ4FY6LFAQRSJBJL5RJ265GORM5": {
       "local": "public/images/mirrors/mirror-26.jpg",
@@ -1298,7 +1309,8 @@
       "prefix": "mirror",
       "name": "WA_20261123_barbershop-wall-mirror.jpeg",
       "eTag": "\"{B23C2E3C-1182-4292-95F6-29D7BA67459D},2\"",
-      "alt": "Custom mirror installation"
+      "alt": "Custom mirror installation",
+      "rebuild": true
     },
     "01ZVD33C4RQFWBBLMEENEJYK2T5NN4T2FQ": {
       "local": "public/images/mirrors/mirror-27.jpg",
@@ -1308,7 +1320,8 @@
       "prefix": "mirror",
       "name": "WA_20261123_vanity-mirror.jpeg",
       "eTag": "\"{106C8191-84AD-4823-9C2B-53EB5BC9E8B0},2\"",
-      "alt": "Custom mirror installation"
+      "alt": "Custom mirror installation",
+      "rebuild": true
     }
   }
 }
