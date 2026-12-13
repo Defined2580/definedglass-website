@@ -23,8 +23,12 @@
   {
     "@context": "https://schema.org",
     "@type": "HomeAndConstructionBusiness",
+    "@id": "https://definedglass.com/#business",
     "name": "Defined Glass Creations",
+    "legalName": "Defined Glass Creations LLC",
+    "alternateName": "Defined Glass",
     "url": "https://definedglass.com/",
+    "logo": "https://definedglass.com/public/apple-touch-icon.png",
     "image": "https://definedglass.com/public/images/hero/hero-1.jpg",
     "telephone": "+1-732-708-2580",
     "email": "info@definedglass.com",
@@ -38,9 +42,126 @@
       "postalCode": "07731",
       "addressCountry": "US"
     },
-    "areaServed": ["New Jersey", "Pennsylvania", "New York"],
-    "sameAs": ["https://www.instagram.com/definedglass/"],
-    "description": "Full-service glass supply and installation: frameless shower doors, custom mirrors, glass railings, office partitions, storefronts and curtain wall systems across NJ, PA and NY."
+    "hasMap": "https://maps.google.com/?q=1179+Lakewood+Farmingdale+Rd+Howell+NJ",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
+        ],
+        "opens": "09:00",
+        "closes": "16:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    ],
+    "areaServed": [
+      {
+        "@type": "State",
+        "name": "New Jersey"
+      },
+      {
+        "@type": "State",
+        "name": "Pennsylvania"
+      },
+      {
+        "@type": "State",
+        "name": "New York"
+      }
+    ],
+    "knowsAbout": [
+      "Frameless shower doors",
+      "Custom mirrors",
+      "Glass railings",
+      "Office glass partitions",
+      "Storefronts",
+      "Curtain wall systems"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Glass services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Frameless shower doors and enclosures",
+            "description": "Custom frameless and semi-frameless shower enclosures, walk-in showers and tub enclosures, hinged, sliding and pivot doors, measured and installed to exact size."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Custom mirrors",
+            "description": "Custom cut and beveled mirrors for bathrooms, vanities, gyms, salons and retail spaces."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Glass railings",
+            "description": "Frameless and post-mount glass railings for decks, stairs, balconies and interior loft edges."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Office glass partitions",
+            "description": "Full-height and partial-height Herculite frameless glass partition systems for offices."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Storefronts",
+            "description": "Aluminum storefront framing and entrance doors, including ADA-compliant entry options."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Curtain wall systems",
+            "description": "Curtain wall and exterior glass packages for commercial and mixed-use projects, coordinated with GCs and architects."
+          }
+        }
+      ]
+    },
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "telephone": "+1-732-708-2580",
+        "email": "info@definedglass.com",
+        "url": "https://definedglass.com/quote/",
+        "areaServed": [
+          "US-NJ",
+          "US-PA",
+          "US-NY"
+        ],
+        "availableLanguage": "English"
+      }
+    ],
+    "potentialAction": {
+      "@type": "QuoteAction",
+      "target": "https://definedglass.com/quote/",
+      "name": "Get a free quote"
+    },
+    "sameAs": [
+      "https://www.instagram.com/definedglass/"
+    ],
+    "description": "Full-service glass supply and installation based in Howell, NJ: frameless shower doors, custom mirrors, glass railings, office partitions, storefronts and curtain wall systems for homeowners, contractors, architects, designers and commercial property owners across NJ, PA and NY. Licensed and insured since 2017. Free estimates."
   }
   </script>
   <!-- SEO_BLOCK_END -->
@@ -139,6 +260,13 @@
     #galleryFilters button { padding:7px 18px; border-radius:4px; border:none; background:#f5f5f5; color:#4b5563; font-size:.8rem; font-weight:600; cursor:pointer; }
     #galleryFilters button[aria-pressed="true"] { background:#0077A8; color:#fff; font-weight:800; text-decoration:underline; text-underline-offset:3px; }
     #galleryFilters button[aria-pressed="true"]::before { content:"✓\00a0"; }
+    .faq-item { border:1px solid #ececec; border-radius:10px; background:#fff; margin-bottom:.75rem; }
+    .faq-item summary { cursor:pointer; list-style:none; padding:1.1rem 3rem 1.1rem 1.25rem; font-family:Montserrat,sans-serif; font-weight:700; font-size:.98rem; color:#3d3d3d; position:relative; }
+    .faq-item summary::-webkit-details-marker { display:none; }
+    .faq-item summary::after { content:"+"; position:absolute; right:1.25rem; top:50%; transform:translateY(-50%); color:#0077A8; font-size:1.4rem; font-weight:400; }
+    .faq-item[open] summary::after { content:"\2212"; }
+    .faq-a { padding:0 1.25rem 1.2rem; color:#6b7280; font-size:.92rem; line-height:1.75; }
+    .faq-a a { color:#0077A8; font-weight:600; }
   </style>
 </head>
 <body class="antialiased">
@@ -182,6 +310,7 @@
       <a href="/gallery/" data-page="gallery" style="font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:#3d3d3d;cursor:pointer;text-decoration:none;">Gallery</a>
       <a href="/about/" data-page="about" style="font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:#3d3d3d;cursor:pointer;text-decoration:none;">About</a>
       <a href="/contact/" data-page="contact" style="font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:#3d3d3d;cursor:pointer;text-decoration:none;">Contact</a>
+      <a href="/faq/" data-page="faq" style="font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:#3d3d3d;cursor:pointer;text-decoration:none;">FAQ</a>
       <a href="/quote/" data-page="quote" style="background:#0077A8;color:#fff;padding:8px 18px;border-radius:4px;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;cursor:pointer;text-decoration:none;">Get A Quote</a>
     </nav>
     <!-- Hamburger button (mobile only) -->
@@ -198,6 +327,7 @@
     <a href="/gallery/" data-page="gallery" style="display:block;padding:12px 0;font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:#3d3d3d;cursor:pointer;border-bottom:1px solid #f5f5f5;text-decoration:none;">Gallery</a>
     <a href="/about/" data-page="about" style="display:block;padding:12px 0;font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:#3d3d3d;cursor:pointer;border-bottom:1px solid #f5f5f5;text-decoration:none;">About</a>
     <a href="/contact/" data-page="contact" style="display:block;padding:12px 0;font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:#3d3d3d;cursor:pointer;border-bottom:1px solid #f5f5f5;text-decoration:none;">Contact</a>
+    <a href="/faq/" data-page="faq" style="display:block;padding:12px 0;font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:#3d3d3d;cursor:pointer;border-bottom:1px solid #f5f5f5;text-decoration:none;">FAQ</a>
     <a href="/quote/" data-page="quote" style="display:block;margin-top:1rem;background:#0077A8;color:#fff;padding:12px 24px;border-radius:4px;font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;cursor:pointer;text-align:center;text-decoration:none;">Get A Quote</a>
   </div>
 </header>
@@ -247,6 +377,10 @@
             <div><strong style="display:block;margin-bottom:.25rem;font-size:.9rem;">Phone</strong><a href="tel:7327082580" style="color:#6b7280;font-size:.85rem;text-decoration:none;">(732) 708-2580</a></div>
           </div>
           <div style="display:flex;gap:1rem;align-items:flex-start;">
+            <div style="width:40px;height:40px;background:#F0F8FF;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;">🕘</div>
+            <div><strong style="display:block;margin-bottom:.25rem;font-size:.9rem;">Showroom Hours</strong><span style="color:#6b7280;font-size:.85rem;line-height:1.6;">Mon to Thu: 9 AM to 4:30 PM<br/>Fri: 9 AM to 1 PM<br/>Walk-ins welcome</span></div>
+          </div>
+          <div style="display:flex;gap:1rem;align-items:flex-start;">
             <div style="width:40px;height:40px;background:#F0F8FF;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;">✉</div>
             <div><strong style="display:block;margin-bottom:.25rem;font-size:.9rem;">Email</strong><a href="mailto:info@definedglass.com" style="color:#6b7280;font-size:.85rem;text-decoration:none;">info@definedglass.com</a></div>
           </div>
@@ -276,6 +410,10 @@
     </div>
   </section>
 </div>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!--  FAQ PAGE                                                              -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
 
 <!-- ══════════════════════════════════════════════════════════════════════ -->
 <!--  QUOTE PAGE                                                            -->
@@ -319,6 +457,7 @@
         <li><a href="/gallery/" data-page="gallery" style="color:#6b7280;font-size:.82rem;cursor:pointer;text-decoration:none;">Gallery</a></li>
         <li><a href="/about/" data-page="about" style="color:#6b7280;font-size:.82rem;cursor:pointer;text-decoration:none;">About</a></li>
         <li><a href="/contact/" data-page="contact" style="color:#6b7280;font-size:.82rem;cursor:pointer;text-decoration:none;">Contact</a></li>
+        <li><a href="/faq/" data-page="faq" style="color:#6b7280;font-size:.82rem;cursor:pointer;text-decoration:none;">FAQ</a></li>
         <li><a href="/quote/" data-page="quote" style="color:#6b7280;font-size:.82rem;cursor:pointer;text-decoration:none;">Get A Quote</a></li>
       </ul>
     </div>
@@ -337,6 +476,7 @@
       <h3 style="color:#fff;font-family:Montserrat,sans-serif;font-weight:700;font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;margin-bottom:1.25rem;">Contact</h3>
       <div style="display:flex;flex-direction:column;gap:.75rem;font-size:.82rem;">
         <div><strong style="color:#d1d5db;display:block;margin-bottom:.2rem;">Showroom</strong><span style="color:#6b7280;">1179 Lakewood Farmingdale Rd<br/>Howell, NJ 07731</span></div>
+        <div><strong style="color:#d1d5db;display:block;margin-bottom:.2rem;">Hours</strong><span style="color:#6b7280;">Mon to Thu 9 AM to 4:30 PM<br/>Fri 9 AM to 1 PM</span></div>
         <div><a href="tel:7327082580" style="color:#6b7280;text-decoration:none;">(732) 708-2580</a></div>
         <div><a href="mailto:info@definedglass.com" style="color:#6b7280;text-decoration:none;">info@definedglass.com</a></div>
         <div style="margin-top:.5rem;"><a href="/quote/" data-page="quote" style="background:#0077A8;color:#fff;padding:8px 16px;border-radius:4px;font-size:.75rem;font-weight:700;text-transform:uppercase;text-decoration:none;display:inline-block;">Get A Free Quote</a></div>
@@ -359,7 +499,7 @@
 
 <script>
   // ── SPA router: real URLs + history ─────────────────────
-  var PAGE_PATHS = { home: '/', services: '/services/', gallery: '/gallery/', about: '/about/', contact: '/contact/', quote: '/quote/' };
+  var PAGE_PATHS = { home: '/', services: '/services/', gallery: '/gallery/', about: '/about/', contact: '/contact/', faq: '/faq/', quote: '/quote/' };
   function pathToPage(path) {
     path = (path || '/').replace(/\/+$/, '') || '/';
     for (var k in PAGE_PATHS) {

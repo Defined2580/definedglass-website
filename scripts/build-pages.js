@@ -36,6 +36,11 @@ const PAGES = {
     title: 'Contact Defined Glass Creations | Howell, NJ Showroom',
     desc: 'Contact Defined Glass Creations for a free estimate. Showroom at 1179 Lakewood Farmingdale Rd, Howell, NJ. Call (732) 708-2580 or email info@definedglass.com.',
   },
+  faq: {
+    dir: 'faq',
+    title: 'FAQ: Shower Doors, Storefronts, Railings | Defined Glass',
+    desc: 'Frameless shower doors near Lakewood, storefront glass in NJ, railings, mirrors, showroom hours and free quotes: answers from Defined Glass in Howell, NJ.',
+  },
   quote: {
     dir: 'quote',
     title: 'Get A Free Quote | Defined Glass Creations',
@@ -60,6 +65,16 @@ function onlySection(html, slug) {
   return out;
 }
 
+// FAQ page: FAQPage structured data built from the visible questions, so the two never drift
+function faqSchema(html) {
+  const strip = (t) => t.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const qa = [...html.matchAll(/<details class="faq-item"><summary>([\s\S]*?)<\/summary><div class="faq-a">([\s\S]*?)<\/div><\/details>/g)]
+    .map(([, q, a]) => ({ '@type': 'Question', name: strip(q), acceptedAnswer: { '@type': 'Answer', text: strip(a) } }));
+  if (!qa.length) throw new Error('no FAQ items found');
+  const data = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: qa };
+  return `  <script type="application/ld+json">\n${JSON.stringify(data, null, 2).replace(/</g, '\\u003c')}\n  </script>\n`;
+}
+
 for (const [slug, p] of Object.entries(PAGES)) {
   let html = master;
   const url = p.dir ? `${BASE}/${p.dir}/` : `${BASE}/`;
@@ -71,6 +86,7 @@ for (const [slug, p] of Object.entries(PAGES)) {
   html = html.replace(/<meta property="og:url" content="[^"]*" \/>/, `<meta property="og:url" content="${url}" />`);
   html = html.replace(/window\.INITIAL_PAGE = '[a-z]+';/, `window.INITIAL_PAGE = '${slug}';`);
   html = onlySection(html, slug);
+  if (slug === 'faq') html = html.replace('</head>', faqSchema(html) + '</head>');
   const file = p.dir ? path.join(p.dir, 'index.html') : 'index.html';
   if (p.dir) fs.mkdirSync(p.dir, { recursive: true });
   fs.writeFileSync(file, html);
@@ -80,7 +96,7 @@ for (const [slug, p] of Object.entries(PAGES)) {
 }
 
 // Sitemap: lastmod = build date, so it stays current on every change
-const PRIORITY = { home: '1.0', services: '0.9', gallery: '0.9', about: '0.7', contact: '0.8', quote: '0.9' };
+const PRIORITY = { home: '1.0', services: '0.9', gallery: '0.9', about: '0.7', contact: '0.8', faq: '0.7', quote: '0.9' };
 const today = new Date().toISOString().slice(0, 10);
 const urls = Object.entries(PAGES).map(([slug, p]) =>
   `  <url><loc>${p.dir ? `${BASE}/${p.dir}/` : `${BASE}/`}</loc><lastmod>${today}</lastmod><priority>${PRIORITY[slug] || '0.5'}</priority></url>`);
